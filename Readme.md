@@ -1,7 +1,7 @@
 # Step 1: Work on your PC (local) 
-1. Create ''wordpress'' directory or folder in Desktop or working directory;
-2. Download ''create-shifter-package'' from [official site](https://github.com/megumiteam/go-create-shifter-package);
-3. Put ''create-shifter-package'' into ''wordpress'' folder;
+1. Create **wordpress** directory or folder in Desktop or working directory;
+2. Download **create-shifter-package** from [official site](https://github.com/megumiteam/go-create-shifter-package);
+3. Put **create-shifter-package** into **wordpress** folder;
 
 
 # Step 2: Work on your server (remote)
@@ -10,19 +10,19 @@
 1. Download database file (sql file) from phpMyAdmin or wp-cli
     Contact the support of your hosting company to know how to download database file from phpMyAdmin or wp-cli;
 2. Do not compress to zip, tar.gz or any type of compression when you download it; 
-    Simply download ''.sql'' file without compress it.
-3. Rename downloaded sql file to ''wp.sql'';
-4. Put renamed ''wp.sql'' file into ''wordpress'';
+    Simply download **.sql** file without compress it.
+3. Rename downloaded sql file to **wp.sql**;
+4. Put renamed **wp.sql** file into **wordpress**;
 
 ## Step 2-2: Get all of your WordPress' files
 1. Connect to your server through FTP, SFTP, SSH or file browser on cPanel on your hosting;
 2. Download whole WordPress folder which includes wp-config.php file, wp-admin folder, wp-content folder and any other files or folders of WordPress;
-3. Rename downloaded WordPress folder to ''webroot'';
-4. Put renamed ''webroot'' folder into ''wordpress'' folder;
+3. Rename downloaded WordPress folder to **webroot**;
+4. Put renamed **webroot** folder into **wordpress** folder;
 
 
 # Step 3: Work on your PC (local)
-When you open ''wordpress'' folder, you'll see downloaded and renamed folder and files in it.
+When you open **wordpress** folder, you'll see downloaded and renamed folder and files in it.
 Like the following tree:
 ```
 wordpress (created folder at step 1)
@@ -53,18 +53,18 @@ wordpress (created folder at step 1)
        └── xmlrpc.php
 ```
 
-1. Double click the ''create-shifter-package'' to create the shifter package;
-2. The ''create-shifter-package'' creates zip archive: ''wordpress.zip'' which contains ''wp.sql'' and''webroot'';
-3. Upload ''wordpress.zip'' file to the Shiter from dashboard of the Shifter
+1. Double click the **create-shifter-package** to create the shifter package;
+2. The **create-shifter-package** creates zip archive: **wordpress.zip** which contains **wp.sql** and**webroot**;
+3. Upload **wordpress.zip** file to the Shiter from dashboard of the Shifter
 
 
 # If you failed to create wordpress.zip
 create-shifter-package cannot create the zip archive.
 Please check files and folder name.
-The folder which contains all of WordPress files should be ''webroot''.
-The exported Wordpress' SQL file should be ''wp.sql''.
-The folder which contents both of above should be ''wordpress''.
-If you name these file or folder different, please rename them and double click ''create-shifter-package'' again to create zip archive.
+The folder which contains all of WordPress files should be **webroot**.
+The exported Wordpress' SQL file should be **wp.sql**.
+The folder which contents both of above should be **wordpress**.
+If you name these file or folder different, please rename them and double click **create-shifter-package** again to create zip archive.
 
 ```
 $ /Users/AMIMOTO/Documents/wordpress/create-shifter-package_darwin_amd64 ; exit;
