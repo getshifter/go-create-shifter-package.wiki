@@ -61,6 +61,11 @@ wordpress (フォルダ)
 
 このような場合は、表示されるツリーをご参照いただき、フォルダ名・ファイル名を変更し、再度 **create-shifter-package** をダブルクリックして zip ファイルを作成してください。
 
+- ファイル名とフォルダ名を確認してください
+- WordPress のファイルを格納するフォルダ名は **webroot** としてください
+- WordPress のデータベースファイル名は **wp.sql** としてください.
+- **webroot** フォルダと **wp.sql** ファイルを格納するフォルダ名は **wordpress** としてください.
+
 ```
 $ /Users/AMIMOTO/Documents/wordpress/go-create-wp-archive_darwin_amd64 ; exit;
 2016/08/30 19:22:04 Working in /Users/AMIMOTO/Documents/wordpress
