@@ -60,11 +60,11 @@ wordpress (created folder at step 1)
 
 # If you failed to create wordpress.zip
 create-shifter-package cannot create the zip archive.
-Please check files and folder name.
-The folder which contains all of WordPress files should be **webroot**.
-The exported Wordpress' SQL file should be **wp.sql**.
-The folder which contents both of above should be **wordpress**.
-If you name these file or folder different, please rename them and double click **create-shifter-package** again to create zip archive.
+- Please check files and folder name.
+- The folder which contains all of WordPress files should be **webroot**.
+- The exported Wordpress' SQL file should be **wp.sql**.
+- The folder which contents both of above should be **wordpress**.
+- If you name these file or folder different, please rename them and double click **create-shifter-package** again to create zip archive.
 
 ```
 $ /Users/AMIMOTO/Documents/wordpress/create-shifter-package_darwin_amd64 ; exit;
