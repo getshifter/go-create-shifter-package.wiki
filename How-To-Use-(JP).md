@@ -21,6 +21,7 @@
     ![Rename your site's Database file to wp.sql](img/img-008.png)
 
 4. **wp.sql** を **wordpress** フォルダの中へ入れてください;
+    ![Move wp.sql file into wordpress folder](img/img-009.png)
 
 ## Step 2-2. WordPress の 本体 の入手
 1. SFTP や FTP でサーバへ接続してください;

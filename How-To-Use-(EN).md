@@ -28,8 +28,8 @@
 2. Download your WordPress' folder which contains wp-config.php file, wp-admin folder, wp-content folder and any other files or folders of WordPress core;
     ![Downloaded WordPress folder into Desktop](img/img-010.png)
     ![Downloaded WordPress folder into Desktop](img/img-011.png)
+
 3. Rename downloaded WordPress folder to **webroot**;
-    ![Rename  WordPress folder as webroot](img/img-012.png)
     ![Rename  WordPress folder as webroot](img/img-013.png)
     ![Rename  WordPress folder as webroot](img/img-014.png)
 4. Put renamed **webroot** folder into **wordpress** folder;
