@@ -1,5 +1,7 @@
 # Step 1: Work on your PC (local)
 1. Create **wordpress** directory or folder in Desktop or working directory;
+    You can download [our Sample wordpress.zip file](img/wordpress.zip), extract and replace with your files and folders. 
+    It contains **wordpress folder**, **wp.sql** and **Latest WordPess Core files**.
     ![wordpress folder created on Desktop](img/img-01.png)
 2. Download **create-shifter-package** from [official site](https://github.com/megumiteam/go-create-shifter-package);
     ![Downloaded **create-shifter-package** on Desktop](img/img-02.png)

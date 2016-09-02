@@ -1,5 +1,7 @@
 # Step 1: PC 側 (ローカル側) での作業
 1. 作業しやすい場所に **wordpress** というフォルダを作成してください;
+    [サンプルの wordpress.zip ファイル](img/wordpress.zip)をダウンロードいただき、お好みの場所に展開・解凍してください。
+    サンプルファイルには Shifter Package に必要な **wordpress フォルダ**, **wp.sql ファイル**と **WordPess のコアファイル一式**が含まれています。
     ![wordpress folder created on Desktop](img/img-01.png)
 2. [公式サイト](https://github.com/megumiteam/go-create-shifter-package)より 環境にあった **create-shifter-package** をダウンロードしてください
     ![Downloaded create-shifter-package on Desktop](img/img-02.png)
