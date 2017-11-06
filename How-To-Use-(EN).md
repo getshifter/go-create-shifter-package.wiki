@@ -3,6 +3,10 @@
 The current project does not compatible with Shifter V2, so please check "[Migrating to Shifter](http://support.getshifter.io/user-guide/migrating-to-shifter)" for export and import.
 
 
+***
+
+
+
 # Step 1: Work on your PC (local)
 1. Create **wordpress** directory or folder in Desktop or working directory;
     - You can download [our Sample wordpress.zip file](img/wordpress.zip), extract and replace with your files and folders.
