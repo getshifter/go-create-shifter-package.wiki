@@ -2,6 +2,8 @@
 Shifter V2 には未対応のため、[Migrating to Shifter](http://support.getshifter.io/user-guide/migrating-to-shifter) を参考に WordPress データのエクスポート、Shifter へのインポートを行ってください。
 
  
+***
+
 
 # Step 1: PC 側 (ローカル側) での作業
 1. 作業しやすい場所に **wordpress** というフォルダを作成してください;
