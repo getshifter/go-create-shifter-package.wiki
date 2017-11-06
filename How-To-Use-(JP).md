@@ -1,5 +1,5 @@
 # 注意点
-Shifter V2 には未対応のため、Migrating to Shifter(http://support.getshifter.io/user-guide/migrating-to-shifter) を参考に WordPress データのエクスポート、Shifter へのインポートを行ってください。
+Shifter V2 には未対応のため、[Migrating to Shifter](http://support.getshifter.io/user-guide/migrating-to-shifter) を参考に WordPress データのエクスポート、Shifter へのインポートを行ってください。
 
  
 
